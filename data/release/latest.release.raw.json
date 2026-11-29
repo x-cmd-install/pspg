@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/okbob/pspg/releases/431808332",
-  "assets_url": "https://api.github.com/repos/okbob/pspg/releases/431808332/assets",
-  "upload_url": "https://uploads.github.com/repos/okbob/pspg/releases/431808332/assets{?name,label}",
-  "html_url": "https://github.com/okbob/pspg/releases/tag/5.9.1",
-  "id": 431808332,
+  "url": "https://api.github.com/repos/okbob/pspg/releases/462084601",
+  "assets_url": "https://api.github.com/repos/okbob/pspg/releases/462084601/assets",
+  "upload_url": "https://uploads.github.com/repos/okbob/pspg/releases/462084601/assets{?name,label}",
+  "html_url": "https://github.com/okbob/pspg/releases/tag/5.9.2",
+  "id": 462084601,
   "author": {
     "login": "okbob",
     "id": 546675,
@@ -25,32 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOBcb6I84ZvN9M",
-  "tag_name": "5.9.1",
+  "node_id": "RE_kwDOBcb6I84bitn5",
+  "tag_name": "5.9.2",
   "target_commitish": "master",
-  "name": "5.9.1",
+  "name": "5.9.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-02T18:09:37Z",
-  "updated_at": "2026-11-02T18:11:06Z",
-  "published_at": "2026-11-02T18:11:06Z",
+  "created_at": "2026-11-29T04:59:57Z",
+  "updated_at": "2026-11-29T05:02:05Z",
+  "published_at": "2026-11-29T05:02:05Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/okbob/pspg/tarball/5.9.1",
-  "zipball_url": "https://api.github.com/repos/okbob/pspg/zipball/5.9.1",
-  "body": "- fix possible crash on correct input data",
-  "reactions": {
-    "url": "https://api.github.com/repos/okbob/pspg/releases/431808332/reactions",
-    "total_count": 2,
-    "+1": 2,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 0,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/okbob/pspg/tarball/5.9.2",
+  "zipball_url": "https://api.github.com/repos/okbob/pspg/zipball/5.9.2",
+  "body": "- fix possible crashes when input has bad format\r\n\r\n**Full Changelog**: https://github.com/okbob/pspg/compare/5.9.1...5.9.2"
 }
