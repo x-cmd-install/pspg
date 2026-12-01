@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,745 · **Forks**: 93 · **Open issues**: 205 · **Contributors**: 32
+- **Stars**: 2,744 · **Forks**: 93 · **Open issues**: 205 · **Contributors**: 32
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 0 | 0 | 1 | 0 | 21 |
-| last60d | 2026-10-01 | 3 | 0 | 0 | 2 | 0 | 41 |
-| 90d | 2026-09-01 | 3 | 1 | 0 | 4 | 0 | 42 |
-| last180d | 2026-06-03 | 3 | 2 | 0 | 5 | 0 | 48 |
-| 360d | 2025-12-05 | 7 | 3 | 0 | 14 | 0 | 79 |
-| last720d | 2024-12-10 | 12 | 5 | 0 | 21 | 0 | 117 |
+| 30d | 2026-11-01 | 2 | 0 | 0 | 1 | 0 | 21 |
+| last60d | 2026-10-02 | 3 | 0 | 0 | 2 | 0 | 41 |
+| 90d | 2026-09-02 | 3 | 1 | 0 | 4 | 0 | 42 |
+| last180d | 2026-06-04 | 3 | 2 | 0 | 5 | 0 | 48 |
+| 360d | 2025-12-06 | 7 | 3 | 0 | 14 | 0 | 79 |
+| last720d | 2024-12-11 | 12 | 5 | 0 | 21 | 0 | 117 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for pspg lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:44:55Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:44:05Z._
