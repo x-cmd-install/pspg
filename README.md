@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `5.9.2` (2026-11-29)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
-- **Stars**: 2,746 · **Forks**: 93 · **Open issues**: 205 · **Contributors**: 32
+- **Stars**: 2,746 · **Forks**: 93 · **Open issues**: 205 · **Contributors**: 33
 
 ## Totals (cumulative)
 
-- **Releases**: 145 · **Merged PRs**: 61 · **Open PRs**: 0 · **Closed issues**: 205 · **Open issues**: 0 · **Commits**: 1409
+- **Releases**: 145 · **Merged PRs**: 62 · **Open PRs**: 0 · **Closed issues**: 205 · **Open issues**: 0 · **Commits**: 1411
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 0 | 0 | 1 | 0 | 21 |
-| last60d | 2026-10-12 | 3 | 0 | 0 | 2 | 0 | 41 |
-| 90d | 2026-09-12 | 3 | 0 | 0 | 3 | 0 | 41 |
-| last180d | 2026-06-14 | 3 | 1 | 0 | 5 | 0 | 48 |
-| 360d | 2025-12-16 | 6 | 3 | 0 | 13 | 0 | 70 |
-| last720d | 2024-12-21 | 12 | 5 | 0 | 21 | 0 | 117 |
+| 30d | 2026-11-12 | 1 | 1 | 0 | 1 | 0 | 22 |
+| last60d | 2026-10-13 | 3 | 1 | 0 | 2 | 0 | 42 |
+| 90d | 2026-09-13 | 3 | 1 | 0 | 3 | 0 | 42 |
+| last180d | 2026-06-15 | 3 | 2 | 0 | 5 | 0 | 49 |
+| 360d | 2025-12-17 | 6 | 4 | 0 | 12 | 0 | 71 |
+| last720d | 2024-12-22 | 12 | 6 | 0 | 21 | 0 | 119 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for pspg lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:13:08Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:39:44Z._
