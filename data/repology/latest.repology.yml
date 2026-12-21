@@ -1,60 +1,3 @@
-- repo: nix_stable_25_05
-  srcname: pspg
-  visiblename: pspg
-  version: 5.8.10
-  origversion: null
-  status: outdated
-  summary: Postgres Pager
-  maintainers:
-    - jl@lafuente.me
-  licenses:
-    - BSD-2-Clause
-- repo: nix_stable_25_11
-  srcname: pspg
-  visiblename: pspg
-  version: 5.8.12
-  origversion: null
-  status: outdated
-  summary: Postgres Pager
-  maintainers:
-    - jl@lafuente.me
-  licenses:
-    - BSD-2-Clause
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: pspg
-  binnames:
-    - pspg
-  visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-1
-  status: newest
-  maintainers:
-    - team+postgresql@tracker.debian.org
-    - mnencia@debian.org
-    - myon@debian.org
-  categories:
-    - misc
-- repo: homebrew
-  srcname: pspg
-  visiblename: pspg
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Unix pager optimized for psql
-- repo: alpine_3_17
-  subrepo: main
-  srcname: pspg
-  binname: pspg
-  visiblename: pspg
-  version: 5.5.9
-  origversion: 5.5.9-r0
-  status: outdated
-  summary: A unix pager optimized for psql
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
 - repo: alpine_3_18
   subrepo: main
   srcname: pspg
@@ -211,13 +154,54 @@
     - jakub@jirutka.cz
   licenses:
     - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: main
+  srcname: pspg
+  binname: pspg
+  visiblename: pspg
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: newest
+  summary: A unix pager optimized for psql
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: raspbian_stable
+  subrepo: main
+  srcname: pspg
+  binnames:
+    - pspg
+  visiblename: pspg
+  version: 5.8.9
+  origversion: 5.8.9-1
+  status: outdated
+  maintainers:
+    - team+postgresql@tracker.debian.org
+    - mnencia@debian.org
+    - myon@debian.org
+  categories:
+    - misc
+- repo: alpine_3_25
+  subrepo: main
+  srcname: pspg
+  binname: pspg-doc
+  visiblename: pspg-doc
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: newest
+  summary: A unix pager optimized for psql (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
 - repo: alpine_edge
   subrepo: main
   srcname: pspg
   binname: pspg
   visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-r0
+  version: 5.9.2
+  origversion: 5.9.2-r0
   status: newest
   summary: A unix pager optimized for psql
   maintainers:
@@ -229,8 +213,8 @@
   srcname: pspg
   binname: pspg-doc
   visiblename: pspg-doc
-  version: 5.9.1
-  origversion: 5.9.1-r0
+  version: 5.9.2
+  origversion: 5.9.2-r0
   status: newest
   summary: A unix pager optimized for psql (documentation)
   maintainers:
@@ -243,8 +227,8 @@
     - pspg
     - pspg-debuginfo
   visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-alt1
+  version: 5.9.2
+  origversion: 5.9.2-alt1
   status: newest
   summary: A unix pager optimized for psql
   maintainers:
@@ -259,8 +243,8 @@
     - pspg
     - pspg-debuginfo
   visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-alt1
+  version: 5.9.2
+  origversion: 5.9.2-alt1
   status: newest
   summary: A unix pager optimized for psql
   maintainers:
@@ -273,8 +257,8 @@
   srcname: pspg
   binname: pspg
   visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-1
+  version: 5.9.2
+  origversion: 5.9.2-1
   status: newest
   summary: Tabular data pager designed to be used with psql
   maintainers:
@@ -332,8 +316,8 @@
   binnames:
     - pspg
   visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-1
+  version: 5.9.2
+  origversion: 5.9.2-1
   status: newest
   maintainers:
     - team+postgresql@tracker.debian.org
@@ -347,8 +331,8 @@
   binnames:
     - pspg
   visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-1
+  version: 5.9.2
+  origversion: 5.9.2-1
   status: newest
   maintainers:
     - team+postgresql@tracker.debian.org
@@ -380,6 +364,36 @@
   version: 4.1.0
   origversion: 4.1.0-1
   status: outdated
+  maintainers:
+    - team+postgresql@tracker.debian.org
+    - mnencia@debian.org
+    - myon@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: pspg
+  binnames:
+    - pspg
+  visiblename: pspg
+  version: 5.9.2
+  origversion: 5.9.2-1
+  status: newest
+  maintainers:
+    - team+postgresql@tracker.debian.org
+    - mnencia@debian.org
+    - myon@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: pspg
+  binnames:
+    - pspg
+  visiblename: pspg
+  version: 5.9.2
+  origversion: 5.9.2-1
+  status: newest
   maintainers:
     - team+postgresql@tracker.debian.org
     - mnencia@debian.org
@@ -450,38 +464,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-db
-- repo: fedora_39
-  subrepo: updates
-  srcname: pspg
-  binnames:
-    - pspg
-    - pspg-debuginfo
-    - pspg-debugsource
-  visiblename: pspg
-  version: 5.8.7
-  origversion: 5.8.7-1.fc39
-  status: outdated
-  summary: A unix pager optimized for psql
-  licenses:
-    - LicenseRef-Callaway-BSD
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: pspg
-  binnames:
-    - pspg
-    - pspg-debuginfo
-    - pspg-debugsource
-  visiblename: pspg
-  version: 5.8.0
-  origversion: 5.8.0-1.fc39
-  status: legacy
-  summary: A unix pager optimized for psql
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: pspg
@@ -515,20 +497,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: pspg
-  binnames:
-    - pspg
-  visiblename: pspg
-  version: 5.8.7
-  origversion: 5.8.7-1.fc41
-  status: legacy
-  summary: A unix pager optimized for psql
-  licenses:
-    - LicenseRef-Callaway-BSD
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: pspg
   binnames:
@@ -537,6 +505,20 @@
   version: 5.8.11
   origversion: 5.8.11-1.fc41
   status: outdated
+  summary: A unix pager optimized for psql
+  licenses:
+    - LicenseRef-Callaway-BSD
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: pspg
+  binnames:
+    - pspg
+  visiblename: pspg
+  version: 5.8.7
+  origversion: 5.8.7-1.fc41
+  status: legacy
   summary: A unix pager optimized for psql
   licenses:
     - LicenseRef-Callaway-BSD
@@ -570,21 +552,6 @@
     - LicenseRef-Callaway-BSD
   categories:
     - Unspecified
-- repo: kali_rolling
-  subrepo: main
-  srcname: pspg
-  binnames:
-    - pspg
-  visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-1
-  status: newest
-  maintainers:
-    - team+postgresql@tracker.debian.org
-    - mnencia@debian.org
-    - myon@debian.org
-  categories:
-    - misc
 - repo: fedora_43
   subrepo: release
   srcname: pspg
@@ -659,7 +626,7 @@
   srcname: databases/pspg
   binname: pspg
   visiblename: databases/pspg
-  version: 5.9.1
+  version: 5.9.2
   origversion: null
   status: newest
   summary: Tabular data pager designed to be used with psql
@@ -735,10 +702,32 @@
 - repo: homebrew
   srcname: pspg
   visiblename: pspg
-  version: 5.9.1
+  version: 5.9.2
   origversion: null
   status: newest
   summary: Unix pager optimized for psql
+- repo: homebrew
+  srcname: pspg
+  visiblename: pspg
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Unix pager optimized for psql
+- repo: kali_rolling
+  subrepo: main
+  srcname: pspg
+  binnames:
+    - pspg
+  visiblename: pspg
+  version: 5.9.2
+  origversion: 5.9.2-1
+  status: newest
+  maintainers:
+    - team+postgresql@tracker.debian.org
+    - mnencia@debian.org
+    - myon@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: dev-db/pspg
   visiblename: dev-db/pspg
@@ -905,6 +894,28 @@
     - jl@lafuente.me
   licenses:
     - BSD-2-Clause
+- repo: nix_stable_25_05
+  srcname: pspg
+  visiblename: pspg
+  version: 5.8.10
+  origversion: null
+  status: outdated
+  summary: Postgres Pager
+  maintainers:
+    - jl@lafuente.me
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_25_11
+  srcname: pspg
+  visiblename: pspg
+  version: 5.8.12
+  origversion: null
+  status: outdated
+  summary: Postgres Pager
+  maintainers:
+    - jl@lafuente.me
+  licenses:
+    - BSD-2-Clause
 - repo: nix_stable_26_05
   srcname: pspg
   visiblename: pspg
@@ -916,10 +927,21 @@
     - jl@lafuente.me
   licenses:
     - BSD-2-Clause
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: pspg
   visiblename: pspg
   version: 5.9.1
+  origversion: null
+  status: outdated
+  summary: Postgres Pager
+  maintainers:
+    - jl@lafuente.me
+  licenses:
+    - BSD-2-Clause
+- repo: nix_unstable
+  srcname: pspg
+  visiblename: pspg
+  version: 5.9.2
   origversion: null
   status: newest
   summary: Postgres Pager
@@ -933,7 +955,7 @@
   visiblename: databases/pspg
   version: 5.9.1
   origversion: null
-  status: newest
+  status: outdated
   summary: UNIX pager optimized for tabular data
   maintainers:
     - op@openbsd.org
@@ -977,8 +999,8 @@
   binnames:
     - pspg
   visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-1
+  version: 5.9.2
+  origversion: 5.9.2-1
   status: newest
   summary: A unix pager optimized for psql
   maintainers:
@@ -1019,9 +1041,9 @@
     - pspg-debuginfo
     - pspg-debugsource
   visiblename: pspg
-  version: 5.9.0
-  origversion: 5.9.0-1.1
-  status: outdated
+  version: 5.9.2
+  origversion: 5.9.2-1.2
+  status: newest
   summary: Pager for PostgreSQL, MariaDB, Percona, and MySQL
   licenses:
     - BSD-2-Clause
@@ -1043,7 +1065,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: pspg
   binnames:
     - pspg
@@ -1058,7 +1080,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: pspg
   binnames:
     - pspg
@@ -1123,50 +1145,12 @@
     - myon@debian.org
   categories:
     - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: pspg
-  binnames:
-    - pspg
-  visiblename: pspg
-  version: 5.8.9
-  origversion: 5.8.9-1
-  status: outdated
-  maintainers:
-    - team+postgresql@tracker.debian.org
-    - mnencia@debian.org
-    - myon@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: pspg
-  binnames:
-    - pspg
-  visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-1
-  status: newest
-  maintainers:
-    - team+postgresql@tracker.debian.org
-    - mnencia@debian.org
-    - myon@debian.org
-  categories:
-    - misc
-- repo: slackbuilds
-  srcname: system/pspg
-  visiblename: system/pspg
-  version: 5.0.5
-  origversion: null
-  status: outdated
-  categories:
-    - system
 - repo: starkos
   subrepo: extra
   srcname: pspg
   visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-1
+  version: 5.9.2
+  origversion: 5.9.2-1
   status: newest
   summary: Advanced postgres pager
   maintainers:
@@ -1174,7 +1158,7 @@
 - repo: t2
   srcname: pspg
   visiblename: pspg
-  version: 5.9.1
+  version: 5.9.2
   origversion: null
   status: newest
   summary: A unix pager optimized for psql
@@ -1310,8 +1294,8 @@
   binnames:
     - pspg
   visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-1
+  version: 5.9.2
+  origversion: 5.9.2-1
   status: newest
   maintainers:
     - team+postgresql@tracker.debian.org
@@ -1324,8 +1308,8 @@
   srcname: pspg
   binname: pspg
   visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1_1
+  version: 5.9.2
+  origversion: 5.9.2_1
   status: newest
   summary: Pager for tables and CSV
   maintainers:
@@ -1336,8 +1320,8 @@
   subrepo: community
   srcname: pspg
   visiblename: pspg
-  version: 5.9.1
-  origversion: 5.9.1-1
+  version: 5.9.2
+  origversion: 5.9.2-1
   status: newest
   summary: A unix pager optimized for psql
   maintainers:
