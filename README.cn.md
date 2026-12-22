@@ -56,30 +56,12 @@ x install pspg
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 0 | 0 | 1 | 0 | 12 |
-| last60d | 2026-10-22 | 3 | 0 | 0 | 2 | 0 | 25 |
-| 90d | 2026-09-22 | 3 | 0 | 0 | 2 | 0 | 42 |
-| last180d | 2026-06-24 | 3 | 1 | 0 | 5 | 0 | 48 |
-| 360d | 2025-12-26 | 5 | 3 | 0 | 12 | 0 | 69 |
-| last720d | 2024-12-31 | 12 | 5 | 0 | 21 | 0 | 119 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/pspg) 上共有 **99** 个发行版报告此项目。**22** 个 ✅ 已是最新上游版本，**60** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `5.9.2` | ✅ latest |
-| Debian 14 | `5.9.2` | ✅ latest |
-| Debian 13 | `5.8.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.8.16` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.8.1` | ⚠️ outdated |
-| Homebrew | `5.9.2` | ✅ latest |
-| Fedora rawhide | `5.8.16` | ⚠️ outdated |
-| Nix unstable | `5.9.2` | ✅ latest |
-| Void | `5.9.2` | ✅ latest |
-| Alpine edge | `5.9.2` | ✅ latest |
-| openSUSE Tumbleweed | `5.9.2` | ✅ latest |
+| 30d | 2026-11-22 | 1 | 0 | 0 | 1 | 0 | 12 |
+| last60d | 2026-10-23 | 2 | 0 | 0 | 2 | 0 | 25 |
+| 90d | 2026-09-23 | 3 | 0 | 0 | 2 | 0 | 42 |
+| last180d | 2026-06-25 | 3 | 1 | 0 | 5 | 0 | 48 |
+| 360d | 2025-12-27 | 5 | 3 | 0 | 12 | 0 | 69 |
+| last720d | 2025-01-01 | 12 | 5 | 0 | 21 | 0 | 119 |
 
 ## 改进这些数据
 
@@ -90,4 +72,4 @@ pspg 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:56:23Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:45:30Z._
