@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 0 | 0 | 0 | 0 | 12 |
-| last60d | 2026-10-25 | 2 | 0 | 0 | 2 | 0 | 25 |
-| 90d | 2026-09-25 | 3 | 0 | 0 | 2 | 0 | 42 |
-| last180d | 2026-06-27 | 3 | 1 | 0 | 4 | 0 | 48 |
-| 360d | 2025-12-29 | 5 | 3 | 0 | 12 | 0 | 69 |
-| last720d | 2025-01-03 | 12 | 5 | 0 | 21 | 0 | 118 |
+| 30d | 2026-11-25 | 1 | 0 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-26 | 2 | 0 | 0 | 2 | 0 | 25 |
+| 90d | 2026-09-26 | 3 | 0 | 0 | 2 | 0 | 42 |
+| last180d | 2026-06-28 | 3 | 1 | 0 | 4 | 0 | 48 |
+| 360d | 2025-12-30 | 5 | 3 | 0 | 12 | 0 | 69 |
+| last720d | 2025-01-04 | 12 | 5 | 0 | 21 | 0 | 118 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for pspg lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:25:03Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:29:43Z._
