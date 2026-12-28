@@ -167,21 +167,6 @@
     - jakub@jirutka.cz
   licenses:
     - BSD-2-Clause
-- repo: raspbian_stable
-  subrepo: main
-  srcname: pspg
-  binnames:
-    - pspg
-  visiblename: pspg
-  version: 5.8.9
-  origversion: 5.8.9-1
-  status: outdated
-  maintainers:
-    - team+postgresql@tracker.debian.org
-    - mnencia@debian.org
-    - myon@debian.org
-  categories:
-    - misc
 - repo: alpine_3_25
   subrepo: main
   srcname: pspg
@@ -385,21 +370,6 @@
     - myon@debian.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: pspg
-  binnames:
-    - pspg
-  visiblename: pspg
-  version: 5.9.2
-  origversion: 5.9.2-1
-  status: newest
-  maintainers:
-    - team+postgresql@tracker.debian.org
-    - mnencia@debian.org
-    - myon@debian.org
-  categories:
-    - misc
 - repo: epel_7
   srcname: pspg
   visiblename: pspg
@@ -497,20 +467,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: updates
-  srcname: pspg
-  binnames:
-    - pspg
-  visiblename: pspg
-  version: 5.8.11
-  origversion: 5.8.11-1.fc41
-  status: outdated
-  summary: A unix pager optimized for psql
-  licenses:
-    - LicenseRef-Callaway-BSD
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: release
   srcname: pspg
   binnames:
@@ -524,15 +480,15 @@
     - LicenseRef-Callaway-BSD
   categories:
     - Unspecified
-- repo: fedora_42
-  subrepo: release
+- repo: fedora_41
+  subrepo: updates
   srcname: pspg
   binnames:
     - pspg
   visiblename: pspg
-  version: 5.8.7
-  origversion: 5.8.7-2.fc42
-  status: legacy
+  version: 5.8.11
+  origversion: 5.8.11-1.fc41
+  status: outdated
   summary: A unix pager optimized for psql
   licenses:
     - LicenseRef-Callaway-BSD
@@ -547,6 +503,20 @@
   version: 5.8.16
   origversion: 5.8.16-1.fc42
   status: outdated
+  summary: A unix pager optimized for psql
+  licenses:
+    - LicenseRef-Callaway-BSD
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: pspg
+  binnames:
+    - pspg
+  visiblename: pspg
+  version: 5.8.7
+  origversion: 5.8.7-2.fc42
+  status: legacy
   summary: A unix pager optimized for psql
   licenses:
     - LicenseRef-Callaway-BSD
@@ -1065,7 +1035,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: pspg
   binnames:
     - pspg
@@ -1080,7 +1050,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: pspg
   binnames:
     - pspg
@@ -1139,6 +1109,36 @@
   version: 5.7.2
   origversion: 5.7.2-1
   status: outdated
+  maintainers:
+    - team+postgresql@tracker.debian.org
+    - mnencia@debian.org
+    - myon@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: pspg
+  binnames:
+    - pspg
+  visiblename: pspg
+  version: 5.8.9
+  origversion: 5.8.9-1
+  status: outdated
+  maintainers:
+    - team+postgresql@tracker.debian.org
+    - mnencia@debian.org
+    - myon@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: pspg
+  binnames:
+    - pspg
+  visiblename: pspg
+  version: 5.9.2
+  origversion: 5.9.2-1
+  status: newest
   maintainers:
     - team+postgresql@tracker.debian.org
     - mnencia@debian.org
@@ -1303,6 +1303,18 @@
     - myon@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: pspg
+  binname: pspg
+  visiblename: pspg
+  version: 5.9.2
+  origversion: 5.9.2-1
+  status: newest
+  summary: Tabular data pager designed to be used with psql
+  maintainers:
+    - dharrigan@aur
+  licenses:
+    - BSD
 - repo: void_x86_64
   subrepo: x86_64
   srcname: pspg
