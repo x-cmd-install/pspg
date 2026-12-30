@@ -56,30 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-30 | 2 | 0 | 0 | 1 | 0 | 22 |
-| 90d | 2026-09-30 | 3 | 0 | 0 | 2 | 0 | 42 |
-| last180d | 2026-07-02 | 3 | 1 | 0 | 4 | 0 | 48 |
-| 360d | 2026-01-03 | 5 | 3 | 0 | 11 | 0 | 67 |
-| last720d | 2025-01-08 | 12 | 5 | 0 | 21 | 0 | 118 |
-
-## Distribution status
-
-Reported by **100** distros on [repology.org](https://repology.org/project/pspg). **23** are ✅ on the latest upstream release, **60** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.9.2` | ✅ latest |
-| Debian 14 | `5.9.2` | ✅ latest |
-| Debian 13 | `5.8.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.8.16` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.8.1` | ⚠️ outdated |
-| Homebrew | `5.9.2` | ✅ latest |
-| Fedora rawhide | `5.8.16` | ⚠️ outdated |
-| Nix unstable | `5.9.2` | ✅ latest |
-| Void | `5.9.2` | ✅ latest |
-| Alpine edge | `5.9.2` | ✅ latest |
-| openSUSE Tumbleweed | `5.9.2` | ✅ latest |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-31 | 2 | 0 | 0 | 1 | 0 | 22 |
+| 90d | 2026-10-01 | 3 | 0 | 0 | 2 | 0 | 42 |
+| last180d | 2026-07-03 | 3 | 1 | 0 | 4 | 0 | 48 |
+| 360d | 2026-01-04 | 5 | 3 | 0 | 11 | 0 | 67 |
+| last720d | 2025-01-09 | 12 | 5 | 0 | 21 | 0 | 118 |
 
 ## Improve this data
 
@@ -90,4 +72,4 @@ Install metadata for pspg lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:27:05Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:51:53Z._
