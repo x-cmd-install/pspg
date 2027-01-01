@@ -30,9 +30,9 @@ Overall score: **5.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 1/29 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Security-Policy** (4/10) — security policy file detected
+- **SAST** (0/10) — no SAST tool detected
 
 ## Source
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-11-01 | 2 | 0 | 0 | 1 | 0 | 22 |
-| 90d | 2026-10-02 | 3 | 0 | 0 | 2 | 0 | 42 |
-| last180d | 2026-07-04 | 3 | 1 | 0 | 4 | 0 | 48 |
-| 360d | 2026-01-05 | 5 | 3 | 0 | 11 | 0 | 67 |
-| last720d | 2025-01-10 | 12 | 5 | 0 | 21 | 0 | 118 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-11-02 | 2 | 0 | 0 | 1 | 0 | 22 |
+| 90d | 2026-10-03 | 3 | 0 | 0 | 2 | 0 | 42 |
+| last180d | 2026-07-05 | 3 | 1 | 0 | 4 | 0 | 48 |
+| 360d | 2026-01-06 | 5 | 3 | 0 | 11 | 0 | 67 |
+| last720d | 2025-01-11 | 12 | 5 | 0 | 21 | 0 | 118 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for pspg lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:52:43Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:17:00Z._

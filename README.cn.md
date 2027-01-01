@@ -30,9 +30,9 @@ x install pspg
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 1/29 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Security-Policy** (4/10) — security policy file detected
+- **SAST** (0/10) — no SAST tool detected
 
 ## 源代码
 
@@ -56,12 +56,12 @@ x install pspg
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-11-01 | 2 | 0 | 0 | 1 | 0 | 22 |
-| 90d | 2026-10-02 | 3 | 0 | 0 | 2 | 0 | 42 |
-| last180d | 2026-07-04 | 3 | 1 | 0 | 4 | 0 | 48 |
-| 360d | 2026-01-05 | 5 | 3 | 0 | 11 | 0 | 67 |
-| last720d | 2025-01-10 | 12 | 5 | 0 | 21 | 0 | 118 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-11-02 | 2 | 0 | 0 | 1 | 0 | 22 |
+| 90d | 2026-10-03 | 3 | 0 | 0 | 2 | 0 | 42 |
+| last180d | 2026-07-05 | 3 | 1 | 0 | 4 | 0 | 48 |
+| 360d | 2026-01-06 | 5 | 3 | 0 | 11 | 0 | 67 |
+| last720d | 2025-01-11 | 12 | 5 | 0 | 21 | 0 | 118 |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ pspg 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:52:45Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:17:01Z._
